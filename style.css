@@ -83,3 +83,11 @@ details p{margin:12px 0 0;color:var(--muted)}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .steps .card{counter-increment:s;position:relative;padding-top:48px}
 .steps .card::before{content:counter(s);position:absolute;top:-16px;left:20px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:20px;display:grid;place-items:center}
+
+.proj{border-top:6px solid var(--c);display:flex;flex-direction:column}
+.proj .tag{font-size:13px;font-weight:700;letter-spacing:.5px;color:var(--c)}
+.proj .by{margin-top:auto;padding-top:16px;font-size:14px;font-weight:600;color:var(--muted)}
+.proj .link{margin-top:5px;font-weight:700;color:var(--red);text-decoration:none}
+.proj .link:hover{text-decoration:underline}
+.proj.empty{border:2px dashed var(--border);border-top:2px dashed var(--border);box-shadow:none;background:transparent;text-align:center;justify-content:center}
+.proj.empty .plus{font-size:48px;font-weight:800;color:var(--muted);line-height:1}
